@@ -19,6 +19,14 @@ dependencies {
     implementation("org.jetbrains.exposed:exposed-core:$exposedVersion")
     implementation("org.jetbrains.exposed:exposed-jdbc:$exposedVersion")
     implementation("org.jetbrains.exposed:exposed-dao:${exposedVersion}")
+
+    implementation(kotlin("stdlib"))
+    testImplementation(kotlin("test"))
+    testImplementation("org.junit.jupiter:junit-jupiter:5.14.0")
+}
+
+tasks.test {
+    useJUnitPlatform()
 }
 
 kotlin {
