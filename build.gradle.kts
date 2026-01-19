@@ -23,6 +23,7 @@ dependencies {
     implementation(kotlin("stdlib"))
     testImplementation(kotlin("test"))
     testImplementation("org.junit.jupiter:junit-jupiter:5.14.0")
+    testImplementation("junit:junit:4.12")
 }
 
 tasks.test {
